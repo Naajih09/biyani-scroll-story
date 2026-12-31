@@ -75,6 +75,14 @@ header{position:relative;z-index:5;display:flex;justify-content:space-between;al
 .finale p{color:var(--slate);font-size:18px;line-height:1.6;max-width:580px;margin:18px auto 24px}
 .price{font-weight:800;color:var(--emerald);margin-bottom:24px}
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.brands{margin:34px auto 0;max-width:620px;padding:22px 18px;background:#ffffffd9;border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(8px)}
+.brands .credit{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.brands .credit em{color:var(--gold2);font-style:normal}
+.brands p{font-size:15px;margin:14px auto 16px}
+.brand-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.brand-pills a{display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:13px;background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.brand-pills a.gold{background:var(--gold);color:#451A03;border-color:var(--gold)}
+.brand-pills a.green{background:var(--emerald);color:#fff;border-color:var(--emerald)}
 footer{background:var(--ink);color:#cbd5e1;padding:42px 20px calc(110px + env(safe-area-inset-bottom));text-align:center;font-size:13.5px;line-height:1.9}
 footer b{color:#fff;font-family:Fraunces,serif;font-size:19px}
 footer a{color:var(--gold2);font-weight:800}
@@ -140,14 +148,24 @@ footer a{color:var(--gold2);font-weight:800}
       <a class="btn" href="https://biyani.com.ng">Start free at biyani.com.ng</a>
       <a class="btn ghost" href="#experience">Replay the day ↑</a>
     </div>
+    <div class="brands">
+      <span class="credit">Biyani <em>×</em> NaajihBiz</span>
+      <p><b>Biyani by NaajihBiz</b> — Enabling Ethical Business Growth. Start free at <b>biyani.com.ng</b>, and join NaajihBiz early access for seller lessons and tools.</p>
+      <div class="brand-pills">
+        <a class="gold" href="https://naajihplatform-user-web-3y9z.vercel.app/">Join NaajihBiz early access</a>
+        <a class="green" href="https://www.youtube.com/@naajihbiz?sub_confirmation=1">Subscribe @naajihbiz</a>
+        <a href="https://www.instagram.com/naajihbiz/">Follow @naajihbiz</a>
+      </div>
+    </div>
     <p style="font-size:14px;margin-top:24px">Which part of your shop day is hardest to track? Tell us in the comments.</p>
   </div>
 </section>
 
 <footer>
-  <b>Biyani</b> by NaajihBiz — enabling ethical business growth.<br>
+  <b>Biyani</b> by <b>NaajihBiz</b> — Enabling Ethical Business Growth.<br>
   Sample shop story — figures are illustrative, not a real business.<br>
-  <a href="https://biyani.com.ng">biyani.com.ng</a>
+  <a href="https://biyani.com.ng">biyani.com.ng</a> · <a href="https://naajihplatform-user-web-3y9z.vercel.app/">NaajihBiz early access</a><br>
+  <a href="https://www.youtube.com/@naajihbiz?sub_confirmation=1">Subscribe @naajihbiz</a> · <a href="https://www.instagram.com/naajihbiz/">Follow @naajihbiz</a>
 </footer>
 
 <nav class="sticky-cta" id="stickyCta" aria-label="Start Biyani">
